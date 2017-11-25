@@ -1,4 +1,4 @@
-`
+```
 var point = 
 {
   x:10,
@@ -7,4 +7,4 @@ var point =
 
 console.log(point);
 
-`
+```
